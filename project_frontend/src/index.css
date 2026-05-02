@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.navButton:hover{
+  background-color: aquamarine;
+ 
+}
+
+.navButton{
+  padding: 10px 20px;
+  border-radius: 20%;
+  border: 2px solid transparent;
+}
